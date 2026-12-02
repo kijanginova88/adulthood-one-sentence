@@ -4,12 +4,12 @@
 Writes one sentence — a witty, painfully honest product review of being
 an adult — to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 The gate allows 1 to 160 characters and at most 25 words;
-this sentence is 100 characters and 18 words.
+this sentence is 103 characters and 17 words.
 """
 
 import os
 
-ENTRY = "Two stars: the free trial ended at eighteen and nobody told me the subscription renews in back pain."
+ENTRY = "Two stars: the free trial ended at eighteen, and nobody mentioned the subscription renews in back pain."
 
 
 def main() -> None:
